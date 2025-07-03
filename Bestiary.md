@@ -1,4 +1,4 @@
-[[Valgavoth]]
+[[Valgavoth]] - The Terror Eater
 
 [[Overlords]]
 
@@ -8,6 +8,6 @@
 
 [[Glimmers]]
 
-[[Altanak]]
+[[Altanak]] - The Thrice Called
 
 [[Home]]
