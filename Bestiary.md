@@ -1,6 +1,12 @@
+### Unique Creatures
+
 [[Valgavoth]] - The Terror Eater
 
 [[Overlords]]
+
+[[Altanak]] - The Thrice Called
+
+### Generic Creatures
 
 [[Cellarspawn]]
 
@@ -8,6 +14,5 @@
 
 [[Glimmers]]
 
-[[Altanak]] - The Thrice Called
 
-[[Home]]
+### [[Home]]
