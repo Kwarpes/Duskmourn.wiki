@@ -10,4 +10,4 @@
 
 [[Hauntwoods]]
 
-[[Home]]
+[[Locations]]
