@@ -1,6 +1,6 @@
 [[The House]]
 
-# Main Zones
+## Main Zones
 
 [[Mistmoors]]
 
@@ -12,7 +12,7 @@
 
 [[Hauntwoods]]
 
-# Sub Zones
+### Sub Zones
 
 [[The Valley of Serenity]] - Mistmoors and Balemurk
 
