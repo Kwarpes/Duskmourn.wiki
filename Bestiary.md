@@ -14,9 +14,16 @@
 
 [[Glitch Ghosts]]
 
+[[Insects]]
+
+[[Quickened Toys]]
+
+[[Wickerfolk]]
+
 **----------------------------**
 
 [[Beasties]]
 
 [[Glimmers]]
+
 ### [[Home]]
