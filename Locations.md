@@ -24,4 +24,4 @@
 
 [[The Hedge Mazes]] - Hauntwoods
 
-[[Home]]
+### [[Home]]
