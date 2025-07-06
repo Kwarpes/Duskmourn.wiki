@@ -5,3 +5,5 @@ This is your Alpha and your Omega. The beginning of your second life. The end of
 [[Bestiary]]
 
 [[Locations]]
+
+[[Factions]]
