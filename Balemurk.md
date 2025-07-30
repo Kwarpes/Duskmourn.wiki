@@ -4,4 +4,6 @@ Basements, Bedrooms, Crypts and Catacombs are some of the common rooms in this a
 
 If one were to go in deep enough into the Balemurk, they would find themselves in [[The Below]]
 
+[[Overlord of the Balemurk]]
+
 [[Locations]]
